@@ -2,7 +2,7 @@
 
 This documentation is meant to summarize the procedure for the submission of data to the dbGaP repository. You are encouraged to review the [dbGaP Study Submission Guide](https://www.ncbi.nlm.nih.gov/gap/docs/submissionguide/) from NCBI, which covers all aspects of the submission process in detail. This [dbGaP Flow Diagram](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/GetPdf.cgi?document_name=HowToSubmit.pdf) provides a high-level overview of the submission process. The submission of study data into dbGaP is a two-step process: study registration and data submission.
 
-## <u>Step 1 - Study Registration<u>
+## **<u>Step 1 - Study Registration<u>**
 NCBI provides a [db GaP Registration Guide](https://sharing.nih.gov/genomic-data-sharing-policy/submitting-genomic-data/how-to-register-and-submit-a-study-in-dbgap), which covers each step of the registration process in detail. A summary of this process is provided below. The study registration process should be initiated by the PI of the study.
 
 **1. Identify the appropriate GPA (Genomic Program Administrator) and send the required documentation to the GPA.**
@@ -35,19 +35,42 @@ Once the GPA initiates the registration in dbGaP, the PI, or their designated su
 The PI, or their designated subordinate, will then enter the basic study information into dbGaP. This information can be updated as needed.
 The GPA will then upload the signed Institutional Certification and create a Data Use Certification in dbGaP
 
-The Institutional Certification ensures that the study complies with the GDS policy and sets limitations, if any, on how other researchers can use the datasets. 
+The Institutional Certification ensures that the study complies with the Genomic Data Sharing (GDS) policy and sets limitations, if any, on how other researchers can use the datasets. 
 
 **NIH Funded Researches**: Should already have completed a signed institutional certification submitted as part of [Just In Time Process](https://www.era.nih.gov/applicants/submit-jit.htm) and prior to the award.
 
 **Non-NIH funded Researchers:** will need to complete a signed institutional certification to accompany their study submission.
 
-6. GPA verifies the study registration information
+**6. GPA verifies the study registration information**
 
 Once the GPA verifies the study registration in dbGaP, the PI, or their designated subordinate, will receive an email invitation to the dbGaP submission portal. The registration system then changes the study to "Complete" and locks the study to prevent further changes until the study is released. 
 
-7. PI, or designated subordinate, then submits the genomic data to dbGaP and/or another Repository
+## **<u>Step 2 - Data Submission<u>**
 
-As part of the NIH Genomic Data Sharing (GDS) policy, large-scale human genomic studies are required to be registered in dbGaP, but the data can be submitted to dbGaP and/or another repository (e.g. AnVIL), based upon the approved GDS plan.
+Under the NIH GDS policy, large-scale human genomic studies must be registered with dbGaP, but the data can be submitted to dbGaP and/or another repository (e.g. AnVIL), in accordance with the approved GDS plan.
+
+1. Data submission to dbGaP
+
+For researchers who plan to submit data to dbGaP, there is a detailed [study submission guide](https://www.ncbi.nlm.nih.gov/gap/docs/submissionguide/) that covers all aspects of the data submission process and includes templates and instructions on how to format data files in preparation for submission
+
+-After submission of metadata to dbGaP, the PI will receive a study accession number and a password-protected preview site to review and approve.
+
+-The dbGaP team will then process and prepare the data.
+
+-For data that will be submitted to a repository other than dbGaP, the study will have a public page on dbGaP with the metadata and provide access control to users, when necessary.
+
+-After the PI approves the preview site, dbGaP will then publish a public display of summary-level data and controlled-access release of individual-level data. 
+
+-Studies that have been granted an alternate data sharing plan might not need to submit data to dbGaP, but are still required to register the study in dbGaP.
+
+For researchers who plan to submit data to a repository other than dbGaP
+
+-It is still required to register the study with dbGaP and submit the associated study metadata to dbGaP.
+
+
+
+
+
 
 
 
