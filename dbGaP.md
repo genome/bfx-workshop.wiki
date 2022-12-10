@@ -49,7 +49,7 @@ Once the GPA verifies the study registration in dbGaP, the PI, or their designat
 
 Under the NIH GDS policy, large-scale human genomic studies must be registered with dbGaP, but the data can be submitted to dbGaP and/or another repository (e.g. AnVIL), in accordance with the approved GDS plan.
 
-1. Data submission to dbGaP
+**1. Data submission to dbGaP**
 
 For researchers who plan to submit data to dbGaP, there is a detailed [study submission guide](https://www.ncbi.nlm.nih.gov/gap/docs/submissionguide/) that covers all aspects of the data submission process and includes templates and instructions on how to format data files in preparation for submission
 
@@ -63,9 +63,12 @@ For researchers who plan to submit data to dbGaP, there is a detailed [study sub
 
 -Studies that have been granted an alternate data sharing plan might not need to submit data to dbGaP, but are still required to register the study in dbGaP.
 
+**2. Data submission to a repository other than dbGaP**
 For researchers who plan to submit data to a repository other than dbGaP
 
--It is still required to register the study with dbGaP and submit the associated study metadata to dbGaP.
+-It is still required to register the study with dbGaP.
+
+-It is necessary to submit the associated metadata to dbGaP.
 
 
 
