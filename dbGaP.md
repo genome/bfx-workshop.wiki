@@ -26,9 +26,9 @@ genomic-data-sharing/
 Before submitting any data, it is necessary to prepare and obtain an institutional review board (IRB) for a signed [Institutional Certification](https://sharing.nih.gov/genomic-data-sharing-policy/institutional-certifications/about-institutional-certifications) for NIH funded studies. Additional information on completing an Institutional Certification can be found [here](https://sharing.nih.gov/genomic-data-sharing-policy/institutional-certifications/completing-an-institutional-certification-form).
 
 The Human Research Protection Office (HRPO) at Washington University operates the [SWAT! On-Call Service](https://hrpo.wustl.edu/need-help/)
-to help make the IRB review process more transparent and efficient. Through the <u>SWAT! On-Call Service<u/>, HRPO staff are available to answer questions about the IRB review process, provide information on human subject protections, and support your use of [myIRB](https://one.wustl.edu/task/all/myirb)
+to help make the IRB review process more transparent and efficient. Through the <u>SWAT! On-Call Service</u>, HRPO staff are available to answer questions about the IRB review process, provide information on human subject protections, and support your use of [myIRB](https://one.wustl.edu/task/all/myirb)
 
-The <u>SWAT! On-Call Service<u/> can be accessed at (314) 747-6800.  
+The <u>SWAT! On-Call Service</u> can be accessed at (314) 747-6800.  
 An On-Call HRPO staff representative is available to take your call Monday-Friday from 8:00 am to 4:00 pm.
 
 <u>What you will need to obtain an institutional certification letter<u/>
