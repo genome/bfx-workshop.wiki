@@ -33,7 +33,7 @@ Through the SWAT! On-Call Service, HRPO staff are available to answer questions 
 The SWAT! On-Call Service can be accessed at (314) 747-6800.  
 An On-Call HRPO staff representative is available to take your call Monday-Friday from 8:00 am to 4:00 pm.
 
-::What you will need to obtain an institutional certification letter::
+<u>What you will need to obtain an institutional certification letter<u/>
 * Name of the individual to whom the certification letter should be addressed.
 * Dates that samples were collected – before January 25, 2015; after January 25, 2015; not yet
 collected (select all that apply).
