@@ -30,8 +30,7 @@ to help make the IRB review process more transparent and efficient.
 
 Through the SWAT! On-Call Service, HRPO staff are available to answer questions about the IRB review process, provide information on human subject protections, and support your use of [myIRB](https://one.wustl.edu/task/all/myirb)
 
-The SWAT! On-Call Service can be accessed at (314) 747-6800.
-
+The SWAT! On-Call Service can be accessed at (314) 747-6800.  
 An On-Call HRPO staff representative is available to take your call Monday-Friday from 8:00 am to 4:00 pm.
 
 __What you will need to obtain an institutional certification letter:__
