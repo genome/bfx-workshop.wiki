@@ -21,7 +21,7 @@ data submission. For guidance on consent for genomic data sharing, see the ICTS 
 Medicine website here: https://ictsprecisionmedicine.wustl.edu/guidance-best-practices/consent-for-
 genomic-data-sharing/ 
 
-**2. Obtain an Institutional Review Board (IRB) for a signed Institutional Certification**
+**3. Obtain an Institutional Review Board (IRB) for a signed Institutional Certification**
 
 Before submitting any data, it is necessary to prepare and obtain an institutional review board (IRB) for a signed [Institutional Certification](https://sharing.nih.gov/genomic-data-sharing-policy/institutional-certifications/about-institutional-certifications) for NIH funded studies. Additional information on completing an Institutional Certification can be found [here](https://sharing.nih.gov/genomic-data-sharing-policy/institutional-certifications/completing-an-institutional-certification-form).
 
@@ -53,7 +53,7 @@ is entered on a separate tab of the Excel spreadsheet.
 
 
 
-**3. Send the Required Documents and Information to the GPA**
+**4. Send the Required Documents and Information to the GPA**
 
 Once you have obtained an Institutional Certification, you should work on gathering basic study information that will later be entered into dbGaP during registration. A list of standard information gathered at this point in the process is provided below. Some funding institutes/centers (ICs) might require additional information at this stage. These details will be provided by the GPA.
 
@@ -64,15 +64,15 @@ Once you have obtained an Institutional Certification, you should work on gather
 * Consent groups
 * Acknowledgement statement
 
-**4. The GPA Registers the Study in dbGaP**
+**5. The GPA Registers the Study in dbGaP**
 
 Once the basic study information has been received and the Institutional Certifications have been approved, the GPA will start the registration process in the dbGaP system using the PIs name, study name, and grant number (extramural) or protocol number (intramural).
 
-**5. The PI receives an "invite" from the dbGaP system**
+**6. The PI receives an "invite" from the dbGaP system**
 
 Once the GPA initiates the registration in dbGaP, the PI, or their designated subordinate, may receive an email with instructions for completing the study registration process.
 
-**6. PI completes the study registration in dbGaP**
+**7. PI completes the study registration in dbGaP**
 
 The PI, or their designated subordinate, will then enter the basic study information into dbGaP. This information can be updated as needed.
 The GPA will then upload the signed Institutional Certification and create a Data Use Certification in dbGaP
@@ -83,7 +83,7 @@ The Institutional Certification ensures that the study complies with the Genomic
 
 **Non-NIH funded Researchers:** will need to complete a signed institutional certification to accompany their study submission.
 
-**7. GPA verifies the study registration information**
+**8. GPA verifies the study registration information**
 
 Once the GPA verifies the study registration in dbGaP, the PI, or their designated subordinate, will receive an email invitation to the dbGaP submission portal. The registration system then changes the study to "Complete" and locks the study to prevent further changes until the study is released. 
 
