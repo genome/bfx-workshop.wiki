@@ -10,10 +10,11 @@ NCBI provides a [db GaP Registration Guide](https://sharing.nih.gov/genomic-data
 Each funding institute or center (IC) has designated staff, referred to as GPAs, who assist researchers with the process of registering a study and submitting genomic data. A list of current GPAs for each funding institute or center can be found [here](https://sharing.nih.gov/contacts-and-help#gds_support). A GPA is a required part of the registration process. Researchers cannot register a study without using a GPA. This may be a two-step process. First find the associated NIH grant (for example an NIH NCI grant) and determine which division/center it falls under. Then, look up the appropriate GPA for that NIH center. For NCI grants the GPAs are listed [here](https://datascience.cancer.gov/data-sharing/genomic-data-sharing/genomic-data-sharing-policy-contact)
 
 These study registration steps provided here pertain to NIH-funded studies. For non-NIH funded studies, please refer to [How to Submit A Non-NIH funded Study to dbGaP](https://sharing.nih.gov/genomic-data-sharing-policy/submitting-genomic-data/how-to-submit-a-non-nih-funded-study-to-dbgap) for step-by-step instructions.
+If your study is funded by the National Institute of Neurological Disorders and Stroke (NINDS) you can look at this [guideline document](https://wustl.app.box.com/s/y7ntxigajs57vubbm244qlp1wwt430ug). Some example completed registrations are available in the [ICTS WUSTL Grants Library](https://icts.wustl.edu/research-services/research-development-program/wustl-grants-library/).
 
 **2. Ensure that study participants are properly consented**
 
-f you plan to submit genomic data to dbGaP (or to another repository for broad
+If you plan to submit genomic data to dbGaP (or to another repository for broad
 sharing), be sure that you are properly consenting participants for broad data sharing. All consent
 form versions that were actually used to obtain consent from participants to create the
 genetic/genomic data will be reviewed by the IRB prior to providing institutional certification for the
